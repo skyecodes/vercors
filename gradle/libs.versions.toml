@@ -46,7 +46,7 @@ clikt = "5.2.1"
 mordant = "3.1.1"
 graalvm = "1.1.20"
 # DI
-metro = "1.6.0"
+metro = "1.6.1"
 # Logging
 logback = "1.6.8"
 kotlin-logging = "8.0.7"
