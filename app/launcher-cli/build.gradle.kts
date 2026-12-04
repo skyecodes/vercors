@@ -1,6 +1,5 @@
 @file:OptIn(KotlinNativeCacheApi::class)
 
-import org.jetbrains.kotlin.gradle.plugin.mpp.DisableCacheInKotlinVersion
 import org.jetbrains.kotlin.gradle.plugin.mpp.KotlinNativeCacheApi
 import org.jetbrains.kotlin.gradle.plugin.mpp.KotlinNativeTarget
 
@@ -38,21 +37,11 @@ dependencies {
 }
 
 kotlin {
-    sourceSets {
-        commonMain.configure {
-            kotlin.srcDir("build/generated/ksp/metadata/commonMain/kotlin")
-        }
-    }
-
     targets.withType<KotlinNativeTarget> {
         binaries {
             executable {
                 entryPoint = "app.vercors.launcher.cli.main"
                 baseName = "vercors"
-                disableNativeCache(
-                    DisableCacheInKotlinVersion.`2_4_21`,
-                    "clikt and clikt-mordant both define Context.selfAndAncestors, a duplicate symbol across per-klib caches",
-                )
             }
         }
     }

@@ -45,7 +45,6 @@ dependencies {
     commonMainImplementation(compose.desktop.currentOs)
     commonMainImplementation(libs.filekit.dialogs.compose)
     commonMainImplementation(libs.nucleus.application)
-    commonMainImplementation(libs.nucleus.decorated.window.tao)
     commonMainImplementation(libs.nucleus.notification.common)
     commonMainImplementation(libs.nucleus.notification.windows)
     commonMainImplementation(libs.nucleus.notification.linux)
