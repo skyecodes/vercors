@@ -24,7 +24,7 @@ jobs:
           fetch-depth: 0
 
       - name: Validate the tag was cut from main
-        uses: NucleusFramework/Nucleus/.github/actions/validate-release-ref@0f2ad8a7b0318ebca255213c875100b87fcfffc7 # v3.0.2
+        uses: NucleusFramework/Nucleus/.github/actions/validate-release-ref@a80ed373186bf0e0003d5ec9ea946c7d0c98a2aa # v3.0.3
         with:
           prerelease-branch: main
           prerelease-tag-regex: '^v.*$'
@@ -116,7 +116,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - uses: NucleusFramework/Nucleus/.github/actions/setup-nucleus@0f2ad8a7b0318ebca255213c875100b87fcfffc7 # v3.0.2
+      - uses: NucleusFramework/Nucleus/.github/actions/setup-nucleus@a80ed373186bf0e0003d5ec9ea946c7d0c98a2aa # v3.0.3
         with:
           java-version: '25'
           flatpak: 'true'
@@ -203,7 +203,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - uses: NucleusFramework/Nucleus/.github/actions/setup-nucleus@0f2ad8a7b0318ebca255213c875100b87fcfffc7 # v3.0.2
+      - uses: NucleusFramework/Nucleus/.github/actions/setup-nucleus@a80ed373186bf0e0003d5ec9ea946c7d0c98a2aa # v3.0.3
         with:
           java-version: '25'
           packaging-tools: 'false'
@@ -267,7 +267,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - uses: NucleusFramework/Nucleus/.github/actions/setup-nucleus@0f2ad8a7b0318ebca255213c875100b87fcfffc7 # v3.0.2
+      - uses: NucleusFramework/Nucleus/.github/actions/setup-nucleus@a80ed373186bf0e0003d5ec9ea946c7d0c98a2aa # v3.0.3
         with:
           java-version: '25'
           packaging-tools: 'false'
@@ -298,13 +298,13 @@ jobs:
           pattern: cli-*
           merge-multiple: true
 
-      - uses: NucleusFramework/Nucleus/.github/actions/generate-update-yml@0f2ad8a7b0318ebca255213c875100b87fcfffc7 # v3.0.2
+      - uses: NucleusFramework/Nucleus/.github/actions/generate-update-yml@a80ed373186bf0e0003d5ec9ea946c7d0c98a2aa # v3.0.3
         with:
           artifacts-path: artifacts
           version: ${{ needs.version.outputs.version }}
           channel: ${{ needs.version.outputs.channel }}
 
-      - uses: NucleusFramework/Nucleus/.github/actions/publish-release@0f2ad8a7b0318ebca255213c875100b87fcfffc7 # v3.0.2
+      - uses: NucleusFramework/Nucleus/.github/actions/publish-release@a80ed373186bf0e0003d5ec9ea946c7d0c98a2aa # v3.0.3
         with:
           artifacts-path: artifacts
           tag: ${{ github.ref_name }}
