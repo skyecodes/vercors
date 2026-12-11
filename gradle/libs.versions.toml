@@ -38,7 +38,7 @@ coil = "3.7.0"
 coil-resvg = "1.2.0"
 markdown-renderer = "0.46.0"
 webview = "2.0.3"
-nucleusframework = "3.0.4"
+nucleusframework = "3.0.5"
 composenativetray = "2.1.7"
 filekit = "0.17.1"
 # CLI
