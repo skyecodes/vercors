@@ -34,7 +34,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       # Same Gradle cache provider as the other workflows, so main's cache is the one this restores
-      - uses: NucleusFramework/Nucleus/.github/actions/setup-nucleus@941061212dcd90c34fd7e76e6e0a7572d22d0128 # v3.0.7
+      - uses: NucleusFramework/Nucleus/.github/actions/setup-nucleus@35ead549da652de90b646e631d044653e828b36c # v3.0.8
         with:
           java-version: '25'
           packaging-tools: 'false'
