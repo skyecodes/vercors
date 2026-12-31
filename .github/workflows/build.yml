@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       # Same Gradle cache provider as the release packaging jobs, so main's cache is the one they restore
-      - uses: NucleusFramework/Nucleus/.github/actions/setup-nucleus@3c8ac88713c580a1ae5cdd44e08b83af3494aac2 # v3.0.10
+      - uses: NucleusFramework/Nucleus/.github/actions/setup-nucleus@e97a8bf100f4ea12efe5fcf437d34415ab6cc007 # v3.0.11
         with:
           java-version: '25'
           packaging-tools: 'false'
